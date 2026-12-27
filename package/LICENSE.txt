@@ -1,0 +1,21 @@
+Mantis VR Motion Cancellation Tool
+Copyright (c) 2026 Mantis Simulators. All rights reserved except as stated below.
+
+You may:
+- Download, install and use this software for free, for personal use.
+- Build it from this source for your own personal use.
+- Share the unmodified download, with this licence and the credit to Mantis Simulators left in place.
+
+You may not:
+- Sell it, charge for access to it, or include it in anything you sell.
+- Share modified versions or reuse its code or artwork in other projects.
+- Remove or change the credit to Mantis Simulators.
+
+The Mantis Simulators name and logo may not be used for anything else.
+
+The third-party components listed in THIRD_PARTY.md stay under their own licences,
+and nothing above limits your rights under them.
+
+For anything else, including commercial use, ask me first.
+
+This software is provided as it is, with no warranty. Use it at your own risk.
